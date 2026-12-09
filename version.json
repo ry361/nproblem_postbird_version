@@ -3,9 +3,11 @@
     "version": "1.0.0",
     "releaseDate": "2026-11-17",
     "critical": false,
-    "changelog": [],
+    "download": "https://portal.cfx.re/assets/granted-assets",
+    "changelog": [
+      { "text": "Initial release." }
+    ],
     "missingFeatures": [],
-    "removed": [],
-    "download": "https://github.com/ry361/nproblem-postbird"
+    "removed": []
   }
 }
